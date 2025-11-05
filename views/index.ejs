@@ -1,0 +1,36 @@
+<%- include('partials/header') %>
+
+<section class="chat-wrapper">
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-message bot">
+      <div class="avatar">🤖</div>
+      <div class="bubble">
+        Hai, aku chatbot sederhana berbasis Gemini. Silakan tanya apa saja 😊
+      </div>
+    </div>
+  </div>
+
+  <form id="chatForm" class="chat-input-row">
+    <input
+      type="text"
+      id="messageInput"
+      name="message"
+      autocomplete="off"
+      placeholder="Tulis pesan kamu di sini..."
+      required
+    />
+    <button type="submit" id="sendBtn">Kirim</button>
+  </form>
+
+  <div class="typing-indicator" id="typingIndicator" hidden>
+    Bot sedang mengetik...
+  </div>
+
+  <p class="hint">
+    Tips: coba tanya hal santai, misalnya “rekomendasi belajar pemrograman dari nol”
+    atau “jelaskan AI dengan bahasa sederhana”.
+    <br />Kalau API key belum diisi, bot akan jawab dalam mode demo.
+  </p>
+</section>
+
+<%- include('partials/footer') %>
